@@ -11,7 +11,7 @@ A good start would be:
 
 ***
 
-I wish we'll be able to recover the wiki we, Robin and me, started locally in the servers we installed at CIRM, Nice, in ~2005.
+_I wish we'll be able to recover the wiki we, Robin and me, started locally in the servers we installed at CIRM, Nice, in ~2005._
 
-***
+
 Fred, Oct. 5, 2026
